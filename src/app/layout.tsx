@@ -24,6 +24,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Solomon Tilahun", url: "https://github.com/solomontilahun411" }],
   creator: "Solomon Tilahun",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon.png", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-icon.png" }],
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
