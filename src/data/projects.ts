@@ -9,7 +9,7 @@ export const projects: Project[] = [
     category: "Full Stack",
     technologies: ["React.js", "Django", "JavaScript", "REST API", "CSS"],
     image: "/projects/student-management.svg",
-    githubUrl: "https://github.com/solomontilahun411/student-management-system",
+    githubUrl: "https://github.com/solomontilahun411/university-student-management-system",
     liveDemoUrl: "#",
     featured: true,
     highlights: [
@@ -27,7 +27,7 @@ export const projects: Project[] = [
     category: "Full Stack",
     technologies: ["React.js", "Node.js", "Express.js", "MySQL", "JWT"],
     image: "/projects/evangadi-forum.png",
-    githubUrl: "https://github.com/solomontilahun411/evangadi-forum",
+    githubUrl: "https://github.com/solomontilahun411/evangadi-frontend",
     liveDemoUrl: "#",
     featured: true,
     highlights: [
@@ -45,7 +45,7 @@ export const projects: Project[] = [
     category: "Full Stack",
     technologies: ["React.js", "Django", "CSS", "Python", "REST API"],
     image: "/projects/chatbot.svg",
-    githubUrl: "https://github.com/solomontilahun411/chatbot-react-django",
+    githubUrl: "https://github.com/solomontilahun411/django_chatbot",
     liveDemoUrl: "#",
     featured: true,
     highlights: [
@@ -99,7 +99,7 @@ export const projects: Project[] = [
     category: "Full Stack",
     technologies: ["React.js", "Django", "Python", "CSS", "REST API"],
     image: "/projects/cafe-management.svg",
-    githubUrl: "https://github.com/solomontilahun411/cafe-management-system",
+    githubUrl: "https://github.com/solomontilahun411/cafe_management_system",
     liveDemoUrl: "#",
     featured: false,
     highlights: [
@@ -135,7 +135,7 @@ export const projects: Project[] = [
     category: "Frontend",
     technologies: ["Next.js", "Tailwind CSS", "TypeScript", "Framer Motion"],
     image: "/projects/portfolio.svg",
-    githubUrl: "https://github.com/solomontilahun411/solomon-portfolio",
+    githubUrl: "https://github.com/solomontilahun411/solomon-portifolio",
     liveDemoUrl: "#",
     featured: true,
     highlights: [
