@@ -2,6 +2,24 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    id: "socialsphere-ai",
+    title: "SocialSphere AI",
+    description:
+      "A next-generation AI-powered full-stack social media platform combining feeds, stories, reels, real-time messaging, communities, hashtag discovery, and an integrated AI content copilot.",
+    category: "Full Stack",
+    technologies: ["Next.js 14", "TypeScript", "Django REST", "Tailwind CSS", "Framer Motion"],
+    image: "/projects/socialsphere-ai.svg",
+    githubUrl: "https://github.com/solomontilahun411/social-media-app",
+    liveDemoUrl: "https://social-media-9l9oyzazy-developer-07f2.vercel.app",
+    featured: true,
+    highlights: [
+      "15+ responsive routes including Feed, Reels, Messages, Communities, Post Detail, and Hashtags",
+      "Modular Django REST Framework backend with 7 apps, JWT auth, and custom user profiles",
+      "Interactive Stories viewer, AI Caption & Hashtag Copilot, and Admin moderation dashboard",
+      "Modern glassmorphic dark UI with animated aurora background and micro-interactions",
+    ],
+  },
+  {
     id: "student-management-system",
     title: "Student Management System",
     description:
